@@ -117,7 +117,7 @@ export default function SponsorCard({ embedded = false }) {
           {/* Texts */}
           <div className="min-w-0 flex-1 text-left">
             <div className="text-[10px] font-bold uppercase tracking-widest text-white/60 mb-0.5 flex items-center gap-1.5">
-              <span>{embedded ? 'Kiemelt támogató' : 'Támogatóink'}</span>
+              <span>{embedded ? 'Támogató' : 'Támogatóink'}</span>
               <span className="w-1.5 h-1.5 rounded-full bg-cyan2-400 animate-ping inline-block" />
             </div>
             

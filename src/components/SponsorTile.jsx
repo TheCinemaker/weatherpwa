@@ -1,5 +1,5 @@
 import React from 'react';
-import { Heart } from 'lucide-react';
+import { Heart, ExternalLink } from 'lucide-react';
 import SponsorCard from './SponsorCard';
 
 // Egyetlen csempébe zárt támogatói blokk a főoldal alján (a footer fölött):
@@ -11,6 +11,32 @@ export default function SponsorTile({ sponsors = [] }) {
         <Heart className="w-3.5 h-3.5 text-rose-300" />
         Támogatóink
       </h3>
+
+      {/* Kiemelt, fő támogató: Kőszeg Város / Városüzemeltető */}
+      <a
+        href="https://koszeg.hu"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="block mb-3 rounded-apple-card border border-white/15 bg-white/[0.04] hover:bg-white/[0.08] transition-all active:scale-[0.995] p-3"
+        aria-label="Kőszeg Város – kiemelt, fő támogató (koszeg.hu)"
+      >
+        <div className="text-[10px] font-extrabold uppercase tracking-widest text-cyan2-300 mb-2 flex items-center gap-1.5">
+          <span>Kiemelt, fő támogató</span>
+        </div>
+        <div className="rounded-apple-inner bg-white p-2.5 flex items-center justify-center">
+          <img
+            src="/koszeg-varos-logo.webp"
+            alt="Kőszeg Város és a Kőszegi Városüzemeltető és Kommunális Szolgáltató Nonprofit Kft. logója"
+            width="1000"
+            height="429"
+            loading="lazy"
+            className="w-full h-auto max-h-28 object-contain"
+          />
+        </div>
+        <div className="mt-2 flex items-center justify-end gap-1 text-[9px] font-semibold text-white/50 uppercase tracking-wider">
+          koszeg.hu <ExternalLink className="w-2.5 h-2.5" />
+        </div>
+      </a>
 
       <SponsorCard embedded />
 

@@ -1,5 +1,5 @@
-// Version: 3.1.2
-const CACHE_NAME = 'koszeg-weather-cache-v3.1.2';
+// Version: 3.1.3
+const CACHE_NAME = 'koszeg-weather-cache-v3.1.3';
 const ASSETS_TO_CACHE = [
   '/',
   '/index.html',
